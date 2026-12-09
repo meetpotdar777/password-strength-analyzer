@@ -81,8 +81,6 @@ Password strength is evaluated using bit entropy ($E = L \times \log_2(R)$):
 **Meet Potdar**
 *Full-Stack & Python Developer*
 
----
-
 *Built with ❤️ using Python and SQLite*
 
 ```
