@@ -85,3 +85,6 @@ Password strength is evaluated using bit entropy ($E = L \times \log_2(R)$):
 *Built with ❤️ using Python and SQLite*
 
 ---
+
+## Output
+![Password Strength Analyzer running in VS Code](assets/demo.png)
