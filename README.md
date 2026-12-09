@@ -88,5 +88,5 @@ Password strength is evaluated using bit entropy ($E = L \times \log_2(R)$):
 
 ## Output
 <p align="center">
-  <img src="demo.png" width="600" title="Password Strength Analyzer">
+  <img src="demo.png" width="1000" title="Password Strength Analyzer">
 </p>
